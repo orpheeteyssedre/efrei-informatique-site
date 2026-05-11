@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre Équipe Enseignante - EFREI Informatique</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="assets/images/logo-efrei.png" alt="Logo EFREI">
+                <h1>EFREI Informatique</h1>
+            </div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav class="nav" id="navMenu">
+                <a href="index.html">Accueil</a>
+                <a href="formations.html">Formations</a>
+                <a href="intervenants.html">Intervenants</a>
+                <a href="vie-projets.html">Vie Étudiante</a>
+                <a href="admissions-contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+        <section class="page-section">
+            <h2>Notre Équipe Enseignante</h2>
+            <p>Découvrez les enseignants-chercheurs et intervenants du département de Mathématiques, Informatique, Data et IA de l'EFREI qui accompagnent les étudiants dans leurs apprentissages et leurs recherches.</p>
+
+            <!-- FILTRES PAR DOMAINE -->
+            <div class="filter-section">
+                <button class="filter-btn active" onclick="filterIntervenants('tous')">Tous</button>
+                <button class="filter-btn" onclick="filterIntervenants('data-ia')">Data & IA</button>
+                <button class="filter-btn" onclick="filterIntervenants('informatique')">Informatique</button>
+                <button class="filter-btn" onclick="filterIntervenants('mathematiques')">Mathématiques</button>
+            </div>
+
+            <!-- SECTION MATHÉMATIQUES, INFORMATIQUE, DATA ET IA -->
+            <div class="team-section" data-category="matematiques">
+                <div class="section-header">
+                    <h3>Mathématiques, Informatique, Data et Intelligence Artificielle</h3>
+                    <p>Une équipe d'experts passionnés par l'enseignement et la recherche, formant les futurs ingénieurs et spécialistes du numérique</p>
+                </div>
+
+                <div class="intervenants-grid">
+                    <!-- Intervenant 1 -->
+                    <div class="intervenant-card flip-card" data-category="informatique">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="assets/images/intervenant1.jpg" alt="Youssef Ait El Mahjoub">
+                                <h3>Youssef Ait El Mahjoub</h3>
+                                <p class="titre-poste">Enseignant-chercheur</p>
+                                <p class="expertise">Réseaux de Communication, IT</p>
+                                <p style="font-size: 0.85rem; color: #999; margin-top: 0.5rem;">Cliquez pour retourner</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h4>Détails</h4>
+                                <p><strong>Spécialité :</strong> Architectures Réseaux, Systèmes IT</p>
+                                <p><strong>Expérience :</strong> 8+ ans</p>
+                                <p><strong>Responsabilité :</strong> Responsable de la filière IT</p>
+                                <button class="btn-modal" onclick="openModal('modal-inter1')">Bio Complète</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Intervenant 2 -->
+                    <div class="intervenant-card flip-card" data-category="data-ia">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="assets/images/intervenant2.jpg" alt="Cherifa Ben Khelil">
+                                <h3>Cherifa Ben Khelil</h3>
+                                <p class="titre-poste">Enseignante-chercheuse</p>
+                                <p class="expertise">Informatique, Systèmes Intelligents</p>
+                                <p style="font-size: 0.85rem; color: #999; margin-top: 0.5rem;">Cliquez pour retourner</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h4>Détails</h4>
+                                <p><strong>Spécialité :</strong> Systèmes Multi-agents, IA</p>
+                                <p><strong>Expérience :</strong> Doctorat 2019</p>
+                                <p><strong>Recherche :</strong> Applications Intelligentes</p>
+                                <button class="btn-modal" onclick="openModal('modal-inter2')">Bio Complète</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Intervenant 3 -->
+                    <div class="intervenant-card flip-card" data-category="informatique">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="assets/images/intervenant3.jpg" alt="Marciel Barros Pereira">
+                                <h3>Marciel Barros Pereira</h3>
+                                <p class="titre-poste">Doctorant, Chercheur</p>
+                                <p class="expertise">Réseaux de Communication, Algorithmique</p>
+                                <p style="font-size: 0.85rem; color: #999; margin-top: 0.5rem;">Cliquez pour retourner</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h4>Détails</h4>
+                                <p><strong>Spécialité :</strong> Graph Theory, Optimisation</p>
+                                <p><strong>Expertise :</strong> Analyse Complexité</p>
+                                <p><strong>Recherche :</strong> Algoritmes Distribués</p>
+                                <button class="btn-modal" onclick="openModal('modal-inter3')">Bio Complète</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Intervenant 4 -->
+                    <div class="intervenant-card flip-card" data-category="mathematiques">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="assets/images/intervenant4.jpg" alt="Imène Benkermi">
+                                <h3>Imène Benkermi</h3>
+                                <p class="titre-poste">Enseignante</p>
+                                <p class="expertise">Mathématiques, Systèmes Temps Réel</p>
+                                <p style="font-size: 0.85rem; color: #999; margin-top: 0.5rem;">Cliquez pour retourner</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h4>Détails</h4>
+                                <p><strong>Spécialité :</strong> Ordonnancement, Contrôle</p>
+                                <p><strong>Expérience :</strong> Doctorat 2007</p>
+                                <p><strong>Secteur :</strong> Ancienne industrie 12+ ans</p>
+                                <button class="btn-modal" onclick="openModal('modal-inter4')">Bio Complète</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Intervenant 5 -->
+                    <div class="intervenant-card flip-card" data-category="mathematiques">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <img src="assets/images/intervenant5.jpg" alt="Félix Baschenis">
+                                <h3>Félix Baschenis</h3>
+                                <p class="titre-poste">Enseignant</p>
+                                <p class="expertise">Mathématiques, Informatique</p>
+                                <p style="font-size: 0.85rem; color: #999; margin-top: 0.5rem;">Cliquez pour retourner</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <h4>Détails</h4>
+                                <p><strong>Spécialité :</strong> Calculabilité, Logique</p>
+                                <p><strong>Formation :</strong> Agrégation 2013</p>
+                                <p><strong>Recherche :</strong> Interface Math-Informatique</p>
+                                <button class="btn-modal" onclick="openModal('modal-inter5')">Bio Complète</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODALES INTERVENANTS -->
+    <div id="modal-inter1" class="modal">
+        <div class="modal-content modal-intervenant">
+            <span class="close" onclick="closeModal('modal-inter1')">&times;</span>
+            <div class="modal-intervenant-body">
+                <img src="assets/images/intervenant1.jpg" alt="Youssef Ait El Mahjoub" class="modal-image">
+                <div class="modal-info">
+                    <h3>Youssef Ait El Mahjoub</h3>
+                    <p class="titre-poste"><strong>Enseignant-chercheur, Responsable de la Filière IT</strong></p>
+                    <p class="expertise-detail"><strong>Domaine :</strong> Réseaux de Communication, Architectures IT, Systèmes d'Information</p>
+                    <h4>Parcours</h4>
+                    <p>Master en Informatique, Algorithmique et Modélisation à l'interface des Sciences (AMIS) à l'Université de Versailles-Saint-Quentin-En-Yvelines en 2016. Doctorat soutenu en 2021. Rejoint l'EFREI en 2022.</p>
+                    <h4>Responsabilités</h4>
+                    <p>Responsable de la filière IT du cycle ingénieur. Enseignant dans les modules d'architecture réseaux et systèmes d'information. Encadrant de projets étudiants. Coordination pédagogique avec les partenaires IT.</p>
+                    <h4>Axes de Recherche</h4>
+                    <p>Architectures de communication distribuées, optimisation des réseaux, résilience des systèmes IT. Publications dans des conférences internationales. Expertise en cloud computing et infrastructure moderne.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-inter2" class="modal">
+        <div class="modal-content modal-intervenant">
+            <span class="close" onclick="closeModal('modal-inter2')">&times;</span>
+            <div class="modal-intervenant-body">
+                <img src="assets/images/intervenant2.jpg" alt="Cherifa Ben Khelil" class="modal-image">
+                <div class="modal-info">
+                    <h3>Cherifa Ben Khelil</h3>
+                    <p class="titre-poste"><strong>Enseignante-chercheuse en Informatique</strong></p>
+                    <p class="expertise-detail"><strong>Domaine :</strong> Systèmes Intelligents, Intelligence Artificielle, Informatique distribuée</p>
+                    <h4>Parcours</h4>
+                    <p>Doctorat en Informatique en 2019 en cotutelle entre l'École Nationale des Sciences de l'Informatique de Manouba (Tunisie) et l'Université d'Orléans (France). Laboratoires : RIADI et LIFO. Rejoint l'EFREI en 2024.</p>
+                    <h4>Responsabilités</h4>
+                    <p>Enseignante dans les modules d'IA et systèmes intelligents. Supervision de projets de recherche en systèmes multi-agents. Collaboration avec les entreprises partenaires. Animation de séminaires IA.</p>
+                    <h4>Axes de Recherche</h4>
+                    <p>Systèmes multi-agents, applications intelligentes distribuées, apprentissage collaboratif. Publications dans AAMAS et conférences IA majeures. Collaborations internationales en recherche IA.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-inter3" class="modal">
+        <div class="modal-content modal-intervenant">
+            <span class="close" onclick="closeModal('modal-inter3')">&times;</span>
+            <div class="modal-intervenant-body">
+                <img src="assets/images/intervenant3.jpg" alt="Marciel Barros Pereira" class="modal-image">
+                <div class="modal-info">
+                    <h3>Marciel Barros Pereira</h3>
+                    <p class="titre-poste"><strong>Doctorant, Chercheur en Réseaux de Communication</strong></p>
+                    <p class="expertise-detail"><strong>Domaine :</strong> Théorie des Graphes, Algorithmique, Optimisation</p>
+                    <h4>Parcours</h4>
+                    <p>Doctorant de l'axe de recherche "Réseaux de Communication" à l'EFREI. Formation antérieure en mathématiques appliquées et informatique. Participation à plusieurs projets de recherche en algorithmique distribuée.</p>
+                    <h4>Responsabilités</h4>
+                    <p>Doctorant impliqué dans l'enseignement et encadrement de petits groupes étudiants. Participation aux séminaires de recherche. Collaboration avec l'équipe sur les projets d'algorithmique avancée.</p>
+                    <h4>Axes de Recherche</h4>
+                    <p>Théorie des graphes appliquée aux réseaux, complexité computationnelle, algorithmes d'optimisation distribuée. Travaux sur les problèmes NP-difficiles. Publications en cours dans des revues spécialisées.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-inter4" class="modal">
+        <div class="modal-content modal-intervenant">
+            <span class="close" onclick="closeModal('modal-inter4')">&times;</span>
+            <div class="modal-intervenant-body">
+                <img src="assets/images/intervenant4.jpg" alt="Imène Benkermi" class="modal-image">
+                <div class="modal-info">
+                    <h3>Imène Benkermi</h3>
+                    <p class="titre-poste"><strong>Enseignante en Mathématiques et Systèmes Temps Réel</strong></p>
+                    <p class="expertise-detail"><strong>Domaine :</strong> Mathématiques Appliquées, Ordonnancement, Systèmes Temps Réel</p>
+                    <h4>Parcours</h4>
+                    <p>Doctorat en 2007 à l'Université de Rennes 1 avec recherches sur l'ordonnancement dans les Systèmes Temps Réel. Expérience significative en industrie dans l'automatisation et les systèmes critiques (12+ ans).</p>
+                    <h4>Responsabilités</h4>
+                    <p>Enseignante de mathématiques et systèmes temps réel au cycle ingénieur. Responsable des modules d'ordonnancement et planification. Lien entre théorie mathématique et applications industrielles réelles.</p>
+                    <h4>Axes de Recherche</h4>
+                    <p>Ordonnancement optimisé, systèmes temps réel critiques, méthodes formelles de vérification. Application des théories mathématiques aux problèmes d'automatisation industrielle. Expertise en systèmes embarqués temps réel.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-inter5" class="modal">
+        <div class="modal-content modal-intervenant">
+            <span class="close" onclick="closeModal('modal-inter5')">&times;</span>
+            <div class="modal-intervenant-body">
+                <img src="assets/images/intervenant5.jpg" alt="Félix Baschenis" class="modal-image">
+                <div class="modal-info">
+                    <h3>Félix Baschenis</h3>
+                    <p class="titre-poste"><strong>Enseignant en Mathématiques et Informatique Théorique</strong></p>
+                    <p class="expertise-detail"><strong>Domaine :</strong> Mathématiques Pures, Informatique Théorique, Calculabilité et Logique</p>
+                    <h4>Parcours</h4>
+                    <p>Agrégation en 2013 après double cursus à l'ENS de Cachan. Doctorat en Calculabilité et Logique. Passion pour l'interface entre mathématiques et informatique. Rejoint l'EFREI en 2024.</p>
+                    <h4>Responsabilités</h4>
+                    <p>Enseignant de mathématiques discrètes et informatique théorique. Cours de calculabilité et théorie de la complexité. Supervision de projets mathématiques. Animation de séminaires sur les fondations informatiques.</p>
+                    <h4>Axes de Recherche</h4>
+                    <p>Calculabilité, logique mathématique, théorie de la complexité computationnelle. Fondations théoriques de l'informatique. Publications sur les modèles de calcul non-standards. Expertise en démonstration assistée par ordinateur.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2025 EFREI Informatique. Tous droits réservés.</p>
+        <a href="admissions-contact.html#apropos">À propos du Projet</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <button id="scrollTopBtn" class="scroll-top">↑</button>
+
+</body>
+</html>

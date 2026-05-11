@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formations - EFREI</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="assets/images/logo-efrei.png" alt="Logo EFREI">
+                <h1>EFREI Informatique</h1>
+            </div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav class="nav" id="navMenu">
+                <a href="index.html">Accueil</a>
+                <a href="formations.html">Formations</a>
+                <a href="intervenants.html">Intervenants</a>
+                <a href="vie-projets.html">Vie Étudiante</a>
+                <a href="admissions-contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+        <section class="page-section">
+            <h2>Nos Formations</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">EFREI propose 5 grands programmes avec plus de 10 spécialités. Trouvez la formation qui correspond à votre profil !</p>
+
+            <!-- TABLEAU OBLIGATOIRE -->
+            <div class="table-container">
+                <table class="formations-table">
+                    <thead>
+                        <tr>
+                            <th>Formation</th>
+                            <th>Durée</th>
+                            <th>Modalités</th>
+                            <th>Débouchés</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Programme Grande École - Cycle Ingénieur</strong></td>
+                            <td>5 ans</td>
+                            <td>Initial / Alternance</td>
+                            <td>Ingénieur informatique, Data Engineer, DevOps, Architecte IT</td>
+                            <td><button class="btn-modal" onclick="openModal('modal-licence')">Détails</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bachelor Développeur Web & IA</strong></td>
+                            <td>3 ans</td>
+                            <td>Initial</td>
+                            <td>Développeur Full Stack, Machine Learning Engineer, Data Scientist</td>
+                            <td><button class="btn-modal" onclick="openModal('modal-master')">Détails</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bachelor Cybersécurité & Réseaux</strong></td>
+                            <td>3 ans</td>
+                            <td>Initial</td>
+                            <td>Pentester, Responsable Sécurité, Ingénieur Réseaux</td>
+                            <td><button class="btn-modal" onclick="openModal('modal-cycle')">Détails</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Mastère Data Engineering & IA</strong></td>
+                            <td>2 ans</td>
+                            <td>Initial / Alternance</td>
+                            <td>Data Engineer, ML Engineer, Data Scientist Senior</td>
+                            <td><button class="btn-modal" onclick="openModal('modal-data')">Détails</button></td>
+                        </tr>
+                        <tr>
+                            <td><strong>BTS Services Informatiques aux Organisations</strong></td>
+                            <td>2 ans</td>
+                            <td>Initial / Alternance</td>
+                            <td>Support Informatique, Administrateur Réseaux, Technicien IT</td>
+                            <td><button class="btn-modal" onclick="openModal('modal-bts')">Détails</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- DESCRIPTION PROGRAMS -->
+            <h3 style="margin-top: 3rem;">Les 5 Programmes EFREI</h3>
+            <div class="programs-description">
+                <div class="program-card">
+                    <h4>1. Programme Grande École (PGE)</h4>
+                    <p><strong>Durée :</strong> 5 ans (Prépa 2 ans + Cycle 3 ans)</p>
+                    <p><strong>Objectif :</strong> Former des ingénieurs généralistes en informatique capables de gérer des projets complexes et d'innover.</p>
+                    <p><strong>Spécialités :</strong> Data Science, Information Technology, Cybersécurité, Systèmes Embarqués</p>
+                </div>
+
+                <div class="program-card">
+                    <h4>2. Programme Technologie & Numérique (PEx)</h4>
+                    <p><strong>Durée :</strong> 2-3 ans selon le niveau</p>
+                    <p><strong>Objectif :</strong> Former des spécialistes opérationnels en technologies numériques prêts pour le marché.</p>
+                    <p><strong>Niveaux :</strong> BTS (2 ans), Bachelors (3 ans), Mastères (2 ans)</p>
+                </div>
+
+                <div class="program-card">
+                    <h4>3. Programme Digital & Management (PEx)</h4>
+                    <p><strong>Durée :</strong> 2-3 ans selon le niveau</p>
+                    <p><strong>Objectif :</strong> Former des experts en communication digitale, marketing et UX design.</p>
+                    <p><strong>Niveaux :</strong> BTS Communication, Bachelors, Mastères Spécialisés</p>
+                </div>
+
+                <div class="program-card">
+                    <h4>4. Mastères Spécialisés (MS)</h4>
+                    <p><strong>Durée :</strong> 1-2 ans</p>
+                    <p><strong>Objectif :</strong> Former des experts en Data & IA, Cybersécurité, Green IT, Finance avec expérience requise.</p>
+                    <p><strong>Public :</strong> Professionnels en reconversion ou spécialisation</p>
+                </div>
+
+                <div class="program-card">
+                    <h4>5. Executive Education</h4>
+                    <p><strong>Durée :</strong> Variable</p>
+                    <p><strong>Objectif :</strong> Formations continues et certifications pour cadres en évolution professionnelle.</p>
+                    <p><strong>Public :</strong> Salariés et entrepreneurs</p>
+                </div>
+            </div>
+
+            <!-- OBJECTIFS PÉDAGOGIQUES -->
+            <h3>Objectifs Pédagogiques</h3>
+            <div class="objectives">
+                <div class="objective-item">
+                    <h4>✓ Apprentissage par Projets</h4>
+                    <p>Travaux pratiques réels avec des entreprises partenaires (Google, Amazon, Orange...)</p>
+                </div>
+                <div class="objective-item">
+                    <h4>✓ Pédagogie Innovante</h4>
+                    <p>Méthodes actives, collaborative learning, hackathons, compétitions</p>
+                </div>
+                <div class="objective-item">
+                    <h4>✓ Expertise Pratique</h4>
+                    <p>Langages modernes (Python, Java, JavaScript), outils industry-standard</p>
+                </div>
+                <div class="objective-item">
+                    <h4>✓ Soft Skills</h4>
+                    <p>Communication, leadership, gestion d'équipe, anglais professionnel</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODALES (SOUS-PAGES VIRTUELLES) -->
+
+    <!-- Modal Cycle Ingénieur -->
+    <div id="modal-licence" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal-licence')">&times;</span>
+            <h3> Programme Grande École - Cycle Ingénieur</h3>
+            <p><strong>Durée :</strong> 5 ans (2 ans Prépa + 3 ans Cycle)</p>
+            <p><strong>Type :</strong> Formation Généraliste en Informatique</p>
+            <h4>Description</h4>
+            <p>Le Programme Grande École prépare des ingénieurs généralistes capables de mener des projets informatiques complexes, d'innover et de s'adapter aux changements technologiques. Excellente préparation aux grandes écoles et au marché professionnel.</p>
+            <h4>Prépa Intégrée (P1-P2)</h4>
+            <ul>
+                <li>Mathématiques avancées et algorithmique</li>
+                <li>Physique et sciences de l'ingénieur</li>
+                <li>Programmation (C, Java, Python)</li>
+                <li>Projets transversaux</li>
+            </ul>
+            <h4>Cycle Ingénieur (ING1-ING3) - Spécialités</h4>
+            <ul>
+                <li><strong>Data Science :</strong> Machine Learning, Big Data, IA</li>
+                <li><strong>Information Technology :</strong> Logiciels, Cloud, DevOps</li>
+                <li><strong>Cybersécurité :</strong> Sécurité IT, Réseaux</li>
+                <li><strong>Systèmes Embarqués :</strong> IoT, Robotique</li>
+            </ul>
+            <h4>Débouchés</h4>
+            <p>Ingénieur Logiciels, Data Engineer, Data Scientist, Ingénieur Cybersécurité, Architecte Système, Chef de Projet IT, DevOps Engineer</p>
+            <h4>Admission</h4>
+            <p>Baccalauréat ou équivalent. Appétence pour mathématiques et informatique. Parcoursup ou concours d'accès.</p>
+        </div>
+    </div>
+
+    <!-- Modal Bachelor Web & IA -->
+    <div id="modal-master" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal-master')">&times;</span>
+            <h3> Bachelor Développeur Web & Intelligence Artificielle</h3>
+            <p><strong>Durée :</strong> 3 ans</p>
+            <p><strong>Niveau :</strong> Bac+3 / Grade de Licence</p>
+            <h4>Description</h4>
+            <p>Formation à la fois pratique et théorique pour devenir développeur web full-stack avec spécialité en Intelligence Artificielle. Alterne cours et projets réels avec des entreprises partenaires.</p>
+            <h4>Modules Principaux</h4>
+            <ul>
+                <li><strong>Développement Web :</strong> Frontend (React, Vue.js), Backend (Node.js, Django)</li>
+                <li><strong>Intelligence Artificielle :</strong> Machine Learning, Deep Learning, NLP</li>
+                <li><strong>Data Science :</strong> Pandas, Scikit-learn, TensorFlow</li>
+                <li><strong>Devops & Cloud :</strong> Docker, Kubernetes, AWS/GCP</li>
+            </ul>
+            <h4>Débouchés</h4>
+            <p>Développeur Web Full Stack, Machine Learning Engineer, Data Scientist Junior, AI/ML Developer</p>
+            <h4>Modalités</h4>
+            <p>Initial ou Alternance (3ème année possible en alternance). Stage de 2-3 mois en fin d'année 2 et 3.</p>
+        </div>
+    </div>
+
+    <!-- Modal Cybersécurité -->
+    <div id="modal-cycle" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal-cycle')">&times;</span>
+            <h3> Bachelor Cybersécurité & Réseaux (Grade de Licence)</h3>
+            <p><strong>Durée :</strong> 3 ans</p>
+            <p><strong>Niveau :</strong> Bac+3 / Grade de Licence</p>
+            <h4>Description</h4>
+            <p>Prépare les étudiants aux métiers de la cybersécurité et des réseaux informatiques. Combine théorie de la sécurité et pratique en labs de pentesting.</p>
+            <h4>Domaines Couverts</h4>
+            <ul>
+                <li><strong>Sécurité Informatique :</strong> Cryptographie, Authentification</li>
+                <li><strong>Réseaux :</strong> TCP/IP, Routage, Commutation</li>
+                <li><strong>Ethical Hacking :</strong> Pentesting, Vulnérabilités</li>
+                <li><strong>Gestion Risques :</strong> Normes ISO, RGPD, Compliance</li>
+            </ul>
+            <h4>Débouchés</h4>
+            <p>Pentester, Responsable Sécurité, Administrateur Réseaux, Ingénieur SOC (Security Operations Center)</p>
+            <h4>Certifications</h4>
+            <p>Préparation aux certifications CompTIA Security+, Certified Ethical Hacker (CEH), OSCP</p>
+        </div>
+    </div>
+
+    <!-- Modal Data Engineering & IA -->
+    <div id="modal-data" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal-data')">&times;</span>
+            <h3> Mastère Data Engineering & Intelligence Artificielle</h3>
+            <p><strong>Durée :</strong> 2 ans</p>
+            <p><strong>Niveau :</strong> Bac+5 / Master</p>
+            <h4>Description</h4>
+            <p>Former des experts capables de concevoir et gérer les architectures de données massives et d'implémenter des solutions IA avancées en entreprise.</p>
+            <h4>Spécialités</h4>
+            <ul>
+                <li><strong>Big Data :</strong> Spark, Hadoop, NoSQL</li>
+                <li><strong>Machine Learning Avancé :</strong> Deep Learning, Reinforcement Learning</li>
+                <li><strong>Data Engineering :</strong> ETL, Pipelines, Data Warehousing</li>
+                <li><strong>AI Ethics & Governance :</strong> Responsabilité IA, Biais</li>
+            </ul>
+            <h4>Débouchés</h4>
+            <p>Data Engineer Senior, ML Engineer, Data Scientist Expert, Chief Data Officer (CDO)</p>
+            <h4>Modalités</h4>
+            <p>Initial ou Alternance (2ème année). Projets avec GAFAM (Google, Amazon, etc.)</p>
+        </div>
+    </div>
+
+    <!-- Modal BTS SIO -->
+    <div id="modal-bts" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal-bts')">&times;</span>
+            <h3> BTS Services Informatiques aux Organisations (SIO)</h3>
+            <p><strong>Durée :</strong> 2 ans</p>
+            <p><strong>Niveau :</strong> Bac+2</p>
+            <h4>Description</h4>
+            <p>Formation diplômante reconnue par l'État pour devenir technicien informatique opérationnel. Alternance possible avec une entreprise partenaire.</p>
+            <h4>Deux Spécialités</h4>
+            <ul>
+                <li><strong>SLAM :</strong> Solutions Logicielles et Applications Métier (développement)</li>
+                <li><strong>SISR :</strong> Solutions d'Infrastructure, Systèmes et Réseaux (infra/réseaux)</li>
+            </ul>
+            <h4>Débouchés</h4>
+            <p>Technicien Support Informatique, Administrateur Systèmes, Développeur Junior, Technicien Réseaux</p>
+            <h4>Poursuite d'études</h4>
+            <p>Possibilité de continuer en Bachelor EFREI ou autre école supérieure</p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2025 EFREI - Grande École d'Ingénieurs du Numérique. Tous droits réservés.</p>
+        <a href="admissions-contact.html#apropos">À propos du Projet</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <button id="scrollTopBtn" class="scroll-top">↑</button>
+
+</body>
+</html>

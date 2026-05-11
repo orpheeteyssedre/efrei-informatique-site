@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EFREI - Grande École d'Ingénieurs du Numérique</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="assets/images/logo-efrei.png" alt="Logo EFREI">
+                <h1>EFREI Informatique</h1>
+            </div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav class="nav" id="navMenu">
+                <a href="index.html">Accueil</a>
+                <a href="formations.html">Formations</a>
+                <a href="intervenants.html">Intervenants</a>
+                <a href="vie-projets.html">Vie Étudiante</a>
+                <a href="admissions-contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENU PRINCIPAL -->
+    <main>
+        <!-- HÉRO SECTION -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Bienvenue à EFREI</h2>
+                <p class="hero-subtitle">Grande École d'Ingénieurs et d'Experts du Numérique</p>
+                <p class="hero-description">Formez-vous aux métiers de l'informatique, la data, l'IA et la cybersécurité dans une école d'excellence</p>
+                <a href="formations.html" class="cta-button">Découvrir nos formations</a>
+            </div>
+        </section>
+
+        <!-- PRÉSENTATION EFREI -->
+        <section class="page-section about-efrei">
+            <h2>À Propos d'EFREI</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3> Notre Mission</h3>
+                    <p>EFREI est une Grande École d'Ingénieurs généraliste et d'experts du numérique. Nous accompagnons les étudiants dans l'apprentissage de l'informatique, des mathématiques, de la data, de l'intelligence artificielle et de la gestion de projets.</p>
+                </div>
+                <div class="about-card">
+                    <h3> Nos Forces</h3>
+                    <p>Une pédagogie innovante fondée sur la pratique, une équipe d'enseignants-chercheurs passionnés, des partenariats avec les plus grandes entreprises du secteur, et une vie de campus dynamique.</p>
+                </div>
+                <div class="about-card">
+                    <h3> Débouchés</h3>
+                    <p>Développeur, Data Scientist, Ingénieur Cybersécurité, Architecte Système, Chef de Projet IT... Les diplômés EFREI travaillent dans les plus grandes entreprises comme Google, Amazon, Microsoft, Orange et bien d'autres.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CHIFFRES CLÉS -->
+        <section class="stats-section">
+            <h2>Les Chiffres Clés d'EFREI</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3 class="counter" data-target="50">0</h3>
+                    <p>Enseignants-Chercheurs</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="counter" data-target="2000">0</h3>
+                    <p>Étudiants</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="counter" data-target="5">0</h3>
+                    <p>Formations</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="counter" data-target="10">0</h3>
+                    <p>Spécialités</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CARROUSEL ACTUALITÉS -->
+        <section class="carousel-section">
+            <h2>Actualités & Événements</h2>
+            <div class="carousel">
+                <div class="carousel-slide fade">
+                    <img src="assets/images/image1.jpg" alt="Portes Ouvertes EFREI">
+                    <p> Portes Ouvertes - Venez découvrir nos campus à Paris et Bordeaux</p>
+                </div>
+                <div class="carousel-slide fade">
+                    <img src="assets/images/image2.jpg" alt="Programme Grandes Écoles">
+                    <p> Programme Grande École - Prépa Intégrées + Cycle Ingénieur</p>
+                </div>
+                <div class="carousel-slide fade">
+                    <img src="assets/images/image3.jpg" alt="Projets Étudiants">
+                    <p> Projets Étudiants - Participez à des projets innovants en équipe</p>
+                </div>
+                <button class="carousel-btn prev" onclick="changeSlide(-1)">❮</button>
+                <button class="carousel-btn next" onclick="changeSlide(1)">❯</button>
+            </div>
+        </section>
+
+        <!-- DOMAINES D'EXPERTISE -->
+        <section class="page-section expertise-section">
+            <h2>Domaines d'Expertise</h2>
+            <div class="expertise-grid">
+                <div class="expertise-card">
+                    <div class="expertise-icon"></div>
+                    <h3>Data & Intelligence Artificielle</h3>
+                    <p>Machine Learning, Big Data, Deep Learning, Data Science - Traitez et analysez les mégadonnées de demain</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="expertise-icon"></div>
+                    <h3>Cybersécurité & Réseaux</h3>
+                    <p>Sécurité, Résilience et Confiance Numérique - Protégez les systèmes informatiques critiques</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="expertise-icon"></div>
+                    <h3>Information Technology</h3>
+                    <p>Logiciels, Systèmes d'Information, Cloud Computing - Développez l'infrastructure IT de demain</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="expertise-icon"></div>
+                    <h3>Systèmes Embarqués</h3>
+                    <p>IoT, Robotique, Systèmes Temps Réel - Créez les objets connectés du futur</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORMATIONS  -->
+        <section class="page-section">
+            <h2>Nos Formations</h2>
+            <div class="formations-preview">
+                <div class="formation-item">
+                    <h3> Programme Grande École</h3>
+                    <p><strong>Prépa Intégrées (P1-P2) :</strong> Fondamentaux en informatique, mathématiques et sciences</p>
+                    <p><strong>Cycle Ingénieur (ING1-ING3) :</strong> Spécialisations en Data, IT, Cybersécurité ou Systèmes Embarqués</p>
+                </div>
+                <div class="formation-item">
+                    <h3> Programme Technologie & Numérique</h3>
+                    <p><strong>BTS :</strong> Services Informatiques aux Organisations (SIO)</p>
+                    <p><strong>Bachelors :</strong> Développeur Web & IA, Cybersécurité, Informatique</p>
+                    <p><strong>Mastères :</strong> Data Engineering, Développement Full Stack, Green IT</p>
+                </div>
+                <div class="formation-item">
+                    <h3> Programme Digital & Management</h3>
+                    <p><strong>BTS :</strong> Communication Digitale</p>
+                    <p><strong>Bachelors :</strong> Marketing Digital, UX Design, E-commerce</p>
+                    <p><strong>Mastères :</strong> Communication Digitale, Marketing & Management, UX Design</p>
+                </div>
+            </div>
+            <a href="formations.html" class="cta-button" style="margin-top: 2rem; display: inline-block;">Voir toutes les formations</a>
+        </section>
+
+        <section class="page-section values">
+            <h2>Pourquoi Choisir EFREI ?</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon"></div>
+                    <h3>Pédagogie Innovante</h3>
+                    <p>Apprentissage par projets, travaux pratiques, cas réels avec des entreprises partenaires</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"></div>
+                    <h3>Équipe Experte</h3>
+                    <p>50+ enseignants-chercheurs passionnés, docteurs et experts du secteur, à l'écoute des étudiants</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"></div>
+                    <h3>Ouverture Internationale</h3>
+                    <p>Partenariats avec 100+ universités mondiales, mobilité étudiante, certification internationale</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon"></div>
+                    <h3>Réseau Professionnel</h3>
+                    <p>10 000+ alumni actifs, partenariats avec Google, Amazon, Microsoft, Orange...</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- APPEL À L'ACTION -->
+        <section class="cta-section">
+            <h2>Rejoignez EFREI</h2>
+            <p style="text-align: center; font-size: 1.1rem; margin-bottom: 2rem;">Que vous soyez au lycée, en reconversion ou en recherche de spécialisation, nous avons une formation pour vous.</p>
+            <div class="cta-grid">
+                <a href="formations.html" class="cta-card">
+                    <h3> Formations</h3>
+                    <p>Découvrez nos 5 programmes et 10+ spécialités</p>
+                </a>
+                <a href="admissions-contact.html" class="cta-card">
+                    <h3> Admissions</h3>
+                    <p>Candidatez et rejoignez notre communauté</p>
+                </a>
+                <a href="intervenants.html" class="cta-card">
+                    <h3> Notre Équipe</h3>
+                    <p>Rencontrez nos enseignants-chercheurs</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- VIE DE CAMPUS -->
+        <section class="page-section">
+            <h2>Vie de Campus</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">EFREI c'est aussi une vie d'étudiant riche avec 30+ associations, des événements réguliers et une communauté dynamique.</p>
+            <a href="vie-projets.html" class="cta-button">Découvrir la vie étudiante</a>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2025 EFREI - Grande École d'Ingénieurs du Numérique. Tous droits réservés.</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;"> Paris - Villejuif |  Bordeaux |  www.efrei.fr</p>
+        <a href="admissions-contact.html#apropos">À propos du Projet</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <button id="scrollTopBtn" class="scroll-top">↑</button>
+
+</body>
+</html>

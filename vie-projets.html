@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vie Étudiante et Projets - EFREI Informatique</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <!-- POP-UP BIENVENUE -->
+    <div id="welcomePopup" class="welcome-popup">
+        <div class="welcome-content">
+            <span class="close-popup" onclick="closeWelcomePopup()">&times;</span>
+            <h2>Bienvenue à l'EFREI!</h2>
+            <p>Découvre une partie primordiale de la vie à l'EFREI : l'amusement ! Entre camaraderie, projets innovants et événements inoubliables, tu trouveras bien plus qu'une école. Viens explorer la vie étudiante qui t'attend!</p>
+            <button class="popup-btn" onclick="closeWelcomePopup()">Découvrir</button>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="assets/images/logo-efrei.png" alt="Logo EFREI">
+                <h1>EFREI Informatique</h1>
+            </div>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+            <nav class="nav" id="navMenu">
+                <a href="index.html">Accueil</a>
+                <a href="formations.html">Formations</a>
+                <a href="intervenants.html">Intervenants</a>
+                <a href="vie-projets.html">Vie Étudiante</a>
+                <a href="admissions-contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!--  VIE ÉTUDIANTE -->
+        <section class="page-section">
+            <h2>Vie Étudiante à l'EFREI</h2>
+            <p>Viens découvrir une vie étudiante riche et dynamique avec plus de 30 associations, des événements hebdomadaires, des projets innovants et une communauté soudée où tu peux t'épanouir aussi bien académiquement que personnellement !</p>
+
+            <!-- Associations -->
+            <h3>Nos Associations</h3>
+            <div class="associations-grid">
+                <div class="association-card">
+                    <h4>EFREI Tech</h4>
+                    <p>Club technique autour du développement, robotique et hackathons.</p>
+                </div>
+                <div class="association-card">
+                    <h4>Junior EFREI</h4>
+                    <p>Junior-Entreprise proposant des prestations IT aux entreprises.</p>
+                </div>
+                <div class="association-card">
+                    <h4>BDE Ins'Efrei</h4>
+                    <p>Bureau des étudiants : intégration, soirées, événements et solidarité.</p>
+                </div>
+            </div>
+
+            <!-- Événements - Carousel Horizontal -->
+            <h3>Événements Important</h3>
+            <div class="carousel-events-container">
+                <button class="carousel-nav prev" onclick="scrollEvents(-1)">‹</button>
+                
+                <div class="carousel-events">
+                    <div class="event-card">
+                        <div class="event-image" style="background: #b3d9ff;"></div>                        
+                        <div class="event-info">
+                            <h4>HackEFREI</h4>
+                            <p>Hackathon 24h sur l'IA responsable</p>
+                            <span class="event-date">15-16 Mars 2025</span>
+                        </div>
+                    </div>
+
+                    <div class="event-card">
+                        <div class="event-image" style="background: #f5c5e0;"></div>
+                        <div class="event-info">
+                            <h4>Forum des Métiers</h4>
+                            <p>Rencontre avec 10+ entreprises partenaires</p>
+                            <span class="event-date">10 Avril 2025</span>
+                        </div>
+                    </div>
+
+                    <div class="event-card">
+                        <div class="event-image" style="background: #a8dde1;"></div>
+                        <div class="event-info">
+                            <h4>Gala EFREI</h4>
+                            <p>Soirée annuelle de clôture de l'année</p>
+                            <span class="event-date">30 Mai 2025</span>
+                        </div>
+                    </div>
+
+                    <div class="event-card">
+                        <div class="event-image" style="background: #d5f4e6;"></div>
+                            <h4>WEI</h4>
+                            <p>Activités d'intégration pour les nouveaux</p>
+                            <span class="event-date">Septembre 2025</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-nav next" onclick="scrollEvents(1)">›</button>
+            </div>
+
+            <!-- Galerie photos -->
+            <h3>Moments de Vie au Campus</h3>
+            <div class="gallery-grid-horizontal">
+                <div class="gallery-item-hover">
+                    <img src="assets/images/photo1.jpg" alt="Étudiants lors d'un hackathon">
+                    <div class="gallery-overlay">
+                        <p>Hackathon - Moment d'échange</p>
+                    </div>
+                </div>
+                <div class="gallery-item-hover">
+                    <img src="assets/images/photo2.jpg" alt="Campus EFREI">
+                    <div class="gallery-overlay">
+                        <p>Campus principal - Espace d'apprentissage moderne</p>
+                    </div>
+                </div>
+                <div class="gallery-item-hover">
+                    <img src="assets/images/projet1.jpg" alt="Atelier robotique">
+                    <div class="gallery-overlay">
+                        <p>Atelier Robotique - Innovation et pratique</p>
+                    </div>
+                </div>
+                <div class="gallery-item-hover">
+                    <img src="assets/images/photo4.jpg" alt="Soirée étudiante">
+                    <div class="gallery-overlay">
+                        <p>Vie sociale - Moments conviviaux en équipe</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION PROJETS -->
+        <section class="page-section">
+            <h2>Projets Étudiants Réalisés</h2>
+            <p>Découvrez les projets innovants réalisés par nos étudiants. Passe ta souris sur chaque projet pour voir les détails !</p>
+
+            <div class="carousel-projets-container">
+                <button class="carousel-nav prev" onclick="scrollProjets(-1)">‹</button>
+                
+                <div class="carousel-projets">
+                    <!-- Projet 1 -->
+                    <div class="projet-card-hover">
+                        <img src="assets/images/photo3.jpg" alt="VR Campus Tour">
+                        <div class="projet-overlay">
+                            <h4>VR Campus Tour</h4>
+                            <p class="projet-subtitle">Réalité Virtuelle</p>
+                            <div class="projet-details">
+                                <p><strong>Équipe :</strong> 4 étudiants ING3</p>
+                                <p><strong>Stack :</strong> Unity, C#, Oculus SDK</p>
+                                <p><strong>Résultat :</strong> Lauréat, utilisé aux portes ouvertes</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projet 2 -->
+                    <div class="projet-card-hover">
+                        <img src="assets/images/projet2.jpg" alt="EfreiRide">
+                        <div class="projet-overlay">
+                            <h4>EfreiRide</h4>
+                            <p class="projet-subtitle">Application Mobile</p>
+                            <div class="projet-details">
+                                <p><strong>Équipe :</strong> 3 étudiants Bachelor 3</p>
+                                <p><strong>Stack :</strong> React Native, Node.js, MongoDB</p>
+                                <p><strong>Résultat :</strong> 200 utilisateurs actifs en pilote</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Projet 3 -->
+                    <div class="projet-card-hover">
+                        <img src="assets/images/projet3.jpg" alt="CyberWatch">
+                        <div class="projet-overlay">
+                            <h4>CyberWatch</h4>
+                            <p class="projet-subtitle">Cybersécurité</p>
+                            <div class="projet-details">
+                                <p><strong>Équipe :</strong> 5 étudiants Master Cyber</p>
+                                <p><strong>Stack :</strong> Python, Elasticsearch, Docker</p>
+                                <p><strong>Résultat :</strong> Lauréat CyberJeunes 2025</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-nav next" onclick="scrollProjets(1)">›</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2025 EFREI Informatique. Tous droits réservés.</p>
+        <a href="admissions-contact.html#apropos">À propos du Projet</a>
+    </footer>
+
+    <button id="scrollTopBtn" class="scroll-top">↑</button>
+
+    <script src="js/script.js"></script>
+    <script>
+        const scrollEventsContainer = document.querySelector('.carousel-events');
+        const scrollProjetsContainer = document.querySelector('.carousel-projets');
+
+        function scrollEvents(direction) {
+            if (scrollEventsContainer) {
+                const scrollAmount = 320;
+                scrollEventsContainer.scrollBy({
+                    left: direction * scrollAmount,
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+        function scrollProjets(direction) {
+            if (scrollProjetsContainer) {
+                const scrollAmount = 320;
+                scrollProjetsContainer.scrollBy({
+                    left: direction * scrollAmount,
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+        function closeWelcomePopup() {
+            const popup = document.getElementById('welcomePopup');
+            if (popup) {
+                popup.style.display = 'none';
+            }
+        }
+
+        window.addEventListener('load', function() {
+            const popup = document.getElementById('welcomePopup');
+            if (popup) {
+                popup.style.display = 'flex';
+            }
+        });
+
+        document.addEventListener('click', function(event) {
+            const popup = document.getElementById('welcomePopup');
+            if (popup && event.target === popup) {
+                popup.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
